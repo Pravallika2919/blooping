@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Simple Blogging Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Blogging Platform</h1>
+        <p>Create posts and interact through comments</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Create Post Section -->
+        <section class="create-post">
+            <h2>Create a Blog Post</h2>
+
+            <form>
+                <input type="text" placeholder="Enter post title" required>
+
+                <textarea rows="6" placeholder="Write your blog content here..." required></textarea>
+
+                <button type="submit">Publish Post</button>
+            </form>
+        </section>
+
+        <!-- Blog Posts -->
+        <section class="posts">
+
+            <!-- Post Card -->
+            <article class="post-card">
+                <h2>My First Blog</h2>
+                <p class="author">By Admin | May 26, 2026</p>
+
+                <p>
+                    This is a sample blog post. Users can share ideas,
+                    experiences, tutorials, and more on this blogging platform.
+                </p>
+
+                <!-- Comments -->
+                <div class="comments-section">
+                    <h3>Comments</h3>
+
+                    <div class="comment">
+                        <strong>Rahul:</strong>
+                        <p>Great post! Looking forward to more content.</p>
+                    </div>
+
+                    <div class="comment">
+                        <strong>Ananya:</strong>
+                        <p>This platform design looks clean and modern.</p>
+                    </div>
+
+                    <!-- Comment Form -->
+                    <form class="comment-form">
+                        <input type="text" placeholder="Your name" required>
+                        <textarea rows="3" placeholder="Write a comment..." required></textarea>
+                        <button type="submit">Add Comment</button>
+                    </form>
+                </div>
+            </article>
+
+            <!-- Another Post -->
+            <article class="post-card">
+                <h2>Web Development Tips</h2>
+                <p class="author">By John | May 24, 2026</p>
+
+                <p>
+                    HTML and CSS are the building blocks of modern web
+                    applications. Learning responsive design is essential.
+                </p>
+
+                <div class="comments-section">
+                    <h3>Comments</h3>
+
+                    <div class="comment">
+                        <strong>Priya:</strong>
+                        <p>Very informative article!</p>
+                    </div>
+
+                    <form class="comment-form">
+                        <input type="text" placeholder="Your name" required>
+                        <textarea rows="3" placeholder="Write a comment..." required></textarea>
+                        <button type="submit">Add Comment</button>
+                    </form>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Blogging Platform | Designed with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
